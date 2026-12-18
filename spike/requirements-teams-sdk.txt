@@ -1,0 +1,4 @@
+# Microsoft Teams SDK for Python, GA since May 2026 (spike adapter B)
+# Pinned to the version verified installable/importable on Python 3.14
+# in December 2026.
+microsoft-teams-apps==2.3.0

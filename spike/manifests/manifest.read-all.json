@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "0.1.0",
+  "id": "00000000-0000-0000-0000-000000000000",
+  "packageName": "com.example.asistentrag",
+  "developer": {
+    "name": "Asistente RAG (spike)",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "Asistente RAG",
+    "full": "Asistente RAG del equipo"
+  },
+  "description": {
+    "short": "Responde dudas técnicas repetidas aprendiendo de tus respuestas en Teams.",
+    "long": "Bot prototipo de la Fase 2 con RSC de lectura completa en canales y chats de grupo (con consentimiento del dueño): escucha el contexto, responde solo con confianza alta citando la nota fuente, escala el resto y aprende con /aprende."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [
+    {
+      "botId": "00000000-0000-0000-0000-000000000000",
+      "scopes": ["team", "groupchat", "personal"],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": ["team", "groupchat", "personal"],
+          "commands": [
+            {
+              "title": "ayuda",
+              "description": "Muestra cómo preguntar y cómo enseñar respuestas (/aprende)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "authorization": {
+    "permissions": {
+      "resourceSpecific": [
+        { "name": "ChannelMessage.Read.Group", "type": "Application" },
+        { "name": "ChatMessage.Read.Chat", "type": "Application" }
+      ]
+    }
+  },
+  "validDomains": []
+}

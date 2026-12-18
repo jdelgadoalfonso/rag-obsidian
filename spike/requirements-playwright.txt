@@ -1,0 +1,3 @@
+# Teams Live (personal account) browser adapter.
+# After installing: playwright install chromium
+playwright>=1.59

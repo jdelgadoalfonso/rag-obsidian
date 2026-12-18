@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.rag/
+.venv/
+.venv-spike/
+.env
+*.egg-info/
+dist/
+build/
+# Teams Live browser session profiles (credential material — never commit)
+.teams-live-profile/
+teams-live-profile/
+.browser-profile/
+# Internal harness metadata and task logs (never publish)
+.atl/
+odd/
+# Internal Phase 2 planning docs (not for public release)
+docs/phase2-*.md
